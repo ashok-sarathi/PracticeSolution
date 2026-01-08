@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="BenchmarkSuite/BenchmarkSuite.csproj" />
+  <Project Path="ClassLibrary/ClassLibrary.csproj" />
   <Project Path="ConsoleApp/ConsoleApp.csproj" />
   <Project Path="WebApplication/WebApplication.csproj" />
 </Solution>
