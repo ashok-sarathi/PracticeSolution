@@ -7,7 +7,9 @@ namespace ConsoleApp
         static void Main(string[] args)
         {
             Console.WriteLine("Hello, World!");
-            SortTheWordsUsingWordIdentifier.Process();
+            //SortTheWordsUsingWordIdentifier.Process();
+            AllZeroSumFromIntArray.Execute();
+
             Console.ReadLine();
         }
     }
