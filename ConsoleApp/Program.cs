@@ -8,7 +8,8 @@ namespace ConsoleApp
         {
             Console.WriteLine("Hello, World!");
             //SortTheWordsUsingWordIdentifier.Process();
-            AllZeroSumFromIntArray.Execute();
+            //AllZeroSumFromIntArray.Execute();
+            YieldSample.Execute();
 
             Console.ReadLine();
         }
